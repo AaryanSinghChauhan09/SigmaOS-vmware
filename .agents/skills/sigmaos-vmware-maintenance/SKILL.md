@@ -1,6 +1,6 @@
 ---
 name: sigmaos-vmware-maintenance
-description: Maintain SigmaOS-vmware (sigmaos): VMware Workstation launcher.
+description: "Maintain SigmaOS-vmware (sigmaos): VMware Workstation launcher."
 ---
 
 # SigmaOS-vmware Maintenance & Parity Skill
