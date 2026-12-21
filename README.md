@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `vmware_launcher`
 
+## CLI
+
+```
+sigmaos-vmware — SigmaOS VMware Workstation launcher
+
+Usage: sigmaos-vmware [app-args...]
+
+Candidates (first available wins): vmware:vmrun
+Set SIGMAOS_VMWARE_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
