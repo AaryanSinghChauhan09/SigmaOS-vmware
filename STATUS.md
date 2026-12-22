@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  vmware_launcher
+- Provides:  `vmware_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
